@@ -1,6 +1,7 @@
 Welcome to the tekwebuad_1800016086 wiki!
 
 **Ulasan teknologi NodeJS**
+
 NodeJS adalah aplikasi web server berbasis javascript yang perannya sama seperti PHP, yaitu untuk memproses konten dan transaksi dinamis yang dikirimkan oleh browser, aplikasi mobile, dan lain lain. NodeJS biasanya digunakan untuk membangun aplikasi webserver. Aplikasi Trello, Netflix, dan Uber menggunakan NodeJS untuk membangun aplikasi webserver-nya. NodeJS menggunakan bahasa pemrograman javascript. NodeJS menggunakan prinsip Non-Blocking I/O yang artinya tidak menunggu sampai sebuah request selesai terlebih dahulu untuk melayani request berikutnya. Hal ini membuat NodeJS relatif menerima lebih banyak request dan lebih cepat daripada teknologi webserver lainnya. Oleh karena itu NodeJS mudah untuk diperbesar kapasitasnya atau biasa disebut Scale-up. NodeJS memiliki library yang cukup lengkap dan komunitas yang besar, sehingga mudah untuk mendapatkan open source-nya
 
 **Ekosistem Sistem Operasi**
@@ -31,7 +32,7 @@ Memasang NodeJS
 
 **Screenshoot**
 
-https://github.com/ismietri/tekwebuad_1800016086/issues/1#issue-583452895
+
 ![Screenshoot](https://user-images.githubusercontent.com/62318609/76924662-a90c5000-6909-11ea-9ab1-2da5161beee2.JPG)
 
 
