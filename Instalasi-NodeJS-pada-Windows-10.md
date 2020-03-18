@@ -6,13 +6,13 @@ NodeJS adalah aplikasi web server berbasis javascript yang perannya sama seperti
 
 **Ekosistem Sistem Operasi**
 
-Edition : Window 10 Home Single Language
-Version : 1903
-OS build : 18362.720
-Device name : Laptop-2I4T0SDT
-Processor : Intel(R) Core(TM) i3-6006U CPU @ 2.00GHz 1.99 GHz
-Installed RAM : 4.00 GB
-System type : 64-bit operating system, x64-based processor
+* Edition : Window 10 Home Single Language
+* Version : 1903
+* OS build : 18362.720
+* Device name : Laptop-2I4T0SDT
+* Processor : Intel(R) Core(TM) i3-6006U CPU @ 2.00GHz 1.99 GHz
+* Installed RAM : 4.00 GB
+* System type : 64-bit operating system, x64-based processor
 
 **Langkah-langkah instalasi**
 
