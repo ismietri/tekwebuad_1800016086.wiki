@@ -25,12 +25,12 @@
 
 ![11](https://user-images.githubusercontent.com/62318609/77816078-60674a80-70f2-11ea-98c4-30c06a35651e.JPG)
 
-8. Kemudian buka semua file yang ada di folder **app** yang terdapat dalam folder **src**. Kemudian membuatlah file baru dengan nama **halaman-utama.html**. Isi file seperti pada gambar. Lalu simpan.
+8. Kemudian buka semua file yang ada di folder **app** yang terdapat dalam folder **src**. Kemudian membuatlah file baru dengan nama **halaman-utama.html**. Isi file seperti pada gambar. Lalu simpan pada folder **app**.
 ![12](https://user-images.githubusercontent.com/62318609/77816080-60ffe100-70f2-11ea-9e05-5a3941e639f3.JPG)
 
 ![13](https://user-images.githubusercontent.com/62318609/77816082-60ffe100-70f2-11ea-8802-bb6f7dc51e15.JPG)
 
-9. Buka file **app.component.ts** , ubah pada bagian **tempalteUrl**, file **app.component.html** diganti dengan file yang telah dibuat. Lalu kemudian simpan.
+9. Buka file **app.component.ts** , ubah pada bagian **templateUrl**, file **app.component.html** diganti dengan file yang telah dibuat. Lalu kemudian simpan.
 ![14](https://user-images.githubusercontent.com/62318609/77816083-61987780-70f2-11ea-918a-42c7edce407b.JPG)
 
 10. Secara otomatis laman **localhost:4200** akan ter-refresh, dan akan keluar tampilan baru yang sudah dibuat.
