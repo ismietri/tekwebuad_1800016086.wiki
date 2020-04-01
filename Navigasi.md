@@ -72,7 +72,7 @@
 
 ![21](https://user-images.githubusercontent.com/62318609/78127781-f676da00-743e-11ea-8f9e-365698a56e55.JPG)
 
-![22](https://user-images.githubusercontent.com/62318609/78127782-f70f7080-743e-11ea-93d0-72a1eb37fa58.JPG
+![22](https://user-images.githubusercontent.com/62318609/78127782-f70f7080-743e-11ea-93d0-72a1eb37fa58.JPG)
 
 16. Atur Routing agar ketika **TEACHER** diklik akan muncul tampilan home. Atur routing pada file app-routing.modules.ts, kemudian tambahkan objek baru yaitu **path:'teacher'** dan **component:TeacherComponent** lalu copy dari file app.module.ts **import { TeacherComponent } from './pages/teacher/teacher.component';**
 
@@ -93,6 +93,7 @@
 ![26](https://user-images.githubusercontent.com/62318609/78127792-f971ca80-743e-11ea-88d9-25da20e13e5d.JPG)
 
 **PUSH KE GITHUB**
+
 ![27](https://user-images.githubusercontent.com/62318609/78127794-fa0a6100-743e-11ea-8f92-e210b31576be.JPG)
 
 ![28](https://user-images.githubusercontent.com/62318609/78127734-e8c15480-743e-11ea-84a8-924d4ae23a94.JPG)
