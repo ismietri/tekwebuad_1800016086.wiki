@@ -18,7 +18,7 @@
 
 5. Cek apakah sudah berhasil, dengan membuka Google Chrome lalu ketik **localhost:4200/home** lalu enter. Maka akan keluar tambahan **home works!**
 
-![5](https://user-images.githubusercontent.com/62318609/78127751-ee1e9f00-743e-11ea-91f4-c591de0fbb94.JPG
+![5](https://user-images.githubusercontent.com/62318609/78127751-ee1e9f00-743e-11ea-91f4-c591de0fbb94.JPG)
 
 6. Buat Router untuk mengarahkan Home ke halaman masing-masing, dengan menambahkan perintah **routerLink="/home"**
 
