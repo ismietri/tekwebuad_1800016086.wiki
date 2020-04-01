@@ -1,6 +1,6 @@
 1. Buka command prompt lalu masuk ke folder project yang akan ditambahkan Navigasi. Untuk menjalankan aplikasinya dengan menggunakan perintah **ng serve** . Saat menjalankan aplikasi, command prompt tidak boleh ditutup.
 
-![](![1](https://user-images.githubusercontent.com/62318609/78127744-ebbc4500-743e-11ea-83d1-2bf1e9dfbf21.JPG))
+![1](https://user-images.githubusercontent.com/62318609/78127744-ebbc4500-743e-11ea-83d1-2bf1e9dfbf21.JPG)
 
 2. Buka folder app dari project yang dibuat, kemudian pada file **halaman-utama.html** buat URL untuk di arahkan kehalaman navigasi, buat URL dengan nama **Home** dan **Student**.
 
